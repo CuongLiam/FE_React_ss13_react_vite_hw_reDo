@@ -5,7 +5,8 @@ import './index.css'
 // import App from './components/ep2/App'
 // import App from './components/ep3/App'
 // import App from './components/ep4/App'
-import App from './components/ep5/App'
+// import App from './components/ep5/App'
+import App from './components/ep6/App'
 // import App from './App.tsx'
 
 createRoot(document.getElementById('root')!).render(
